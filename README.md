@@ -4,19 +4,21 @@ A living storybook office for your AI agent team, in one offline HTML file. No i
 
 **Sales page:** visit the GitHub Pages site for this repo once it is published.
 
-**Get Founding Early Access (USD 9, one-time):**
+**Get Founding Early Access (USD 9.99, one-time):**
 https://buy.polar.sh/polar_cl_BGHgWImoX35cNtxEE4Mzbj3QAIJ7qhrV6A0NH4ESMgE
 
+![VINZAGENT Office](assets/product-image.jpg)
 
 ## What this repo is
 
 This repo hosts the public sales page (`index.html`) for VINZAGENT Office. The office file itself is a paid download via Polar and is not in this repo. It is published with GitHub Pages, which is free.
 
 - `index.html` — landing page: features, honest early-access notes, pricing, FAQ.
+- `assets/product-image.jpg` — product image used on the landing page.
 
 ## Honest early access
 
-The current Founding download is v0.9, a visual office with sample data. It does not yet connect to live agent tools, accounts, or external chat services. The v1.0 room editor is built and in final packaging. Founding buyers receive updates through v1.0 as they ship. Live-data connectors and voice are on the roadmap, with no promised release date.
+Version 1.3 is the current Founding download: a visual office with sample data, room editor, rename, browser text-to-speech voice, and a local command queue. It does not yet connect to live agent tools, accounts, or external chat services. Founding buyers receive updates through v1.3. Live-data connectors are on the roadmap, with no promised release date.
 
 Refund: 14-day refund if the file does not open in a modern browser or is materially different from the description. Change-of-mind refunds are not offered after download, because the early-access limits are stated before checkout. Contact kevinp280198@gmail.com with your order email.
 
