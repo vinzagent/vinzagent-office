@@ -18,7 +18,7 @@ This repo hosts the public sales page (`index.html`) for VINZAGENT Office. The o
 
 ## Honest early access
 
-Version 1.3.1 is the current Founding download: a visual office with sample data, room editor, rename, browser text-to-speech voice, and a local command queue. It does not yet connect to live agent tools, accounts, or external chat services. This purchase is for the v1.3.1 Founding download described on the sales page. Future versions are not promised as part of this price. Live-data connectors are on the roadmap, with no promised release date.
+Version 1.3.1 is the current Founding download: a visual office with sample data, room editor, rename, browser text-to-speech voice, and a local command queue. It does not yet connect to live agent tools, accounts, or external chat services. This purchase is for the v1.3.2 Founding download described on the sales page. Future versions are not promised as part of this price. Live-data connectors are on the roadmap, with no promised release date.
 
 Refund: 14-day refund if the file does not open in a modern browser or is materially different from the description. Change-of-mind refunds are not offered after download, because the early-access limits are stated before checkout. Contact kevinp280198@gmail.com with your order email.
 
